@@ -9,14 +9,12 @@ Estudiante de Ingeniería de Sistemas en la UNJFSC (Huacho, Perú), enfocado en 
 ### Herramientas
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="52" height="52" alt="SQL Server" title="SQL Server" />
+  <img src="icon-sqlserver.svg" width="56" height="56" alt="SQL Server" title="SQL Server" />
   &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="52" height="52" alt="MySQL" title="MySQL" />
+  <img src="icon-mysql.svg" width="56" height="56" alt="MySQL" title="MySQL" />
   &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="52" height="52" alt="Git" title="Git" />
+  <img src="icon-git.svg" width="56" height="56" alt="Git" title="Git" />
 </p>
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
 
 ### Mi primer proyecto
 
