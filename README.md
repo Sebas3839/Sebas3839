@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hola, soy Sebastián 👋
 
-<!--
-**Sebas3839/Sebas3839** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería de Sistemas en la UNJFSC (Huacho, Perú), enfocado en análisis de datos.
 
-Here are some ideas to get you started:
+### Ahora estoy aprendiendo
+- SQL Server: vistas, CTE, funciones de ventana e índices
+- Power BI y Python (próximos meses)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Mi primer proyecto
+🛒 [Base de datos de una tienda en SQL Server](https://github.com/Sebas3839/sql_tienda_sqlserver)
+
+### Contacto
+- LinkedIn: (tu enlace)
